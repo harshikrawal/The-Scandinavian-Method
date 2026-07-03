@@ -1,0 +1,40 @@
+{
+  "compilerOptions": {
+    "target": "es5",
+    "lib": ["es6", "es2017", "dom", "dom.iterable", "esnext"],
+    "allowJs": true,
+    "skipLibCheck": true,
+    "strict": false,
+    "forceConsistentCasingInFileNames": true,
+    "noEmit": true,
+    "esModuleInterop": true,
+    "module": "esnext",
+    "moduleResolution": "node",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "jsx": "preserve",
+    "incremental": true,
+    "baseUrl": ".",
+    "paths": {
+      "@/api/*": ["src/api/*"],
+      "@/components/*": ["src/components/*"],
+      "@/contexts/*": ["src/contexts/*"],
+      "@/img/*": ["public/img/*"],
+      "@/libs/*": ["src/libs/*"],
+      "@/public/*": ["public/*"],
+      "@/router/*": ["src/route/*"],
+      "@/styles/*": ["/public/styles/*"],
+      "@/src/*": ["src/*"],
+      "@/tests/*": ["src/tests/*"],
+      "@/utils/*": ["src/utils/*"],
+      "@/views/*": ["src/views/*"]
+    },
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ]
+  },
+  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts", "pages/auth/checkAuthentication"],
+  "exclude": ["node_modules"]
+}
